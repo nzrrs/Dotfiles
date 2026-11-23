@@ -18,7 +18,8 @@ alias clean='cleanmate'
 
 
 #Compiler 
-alias gccW='gcc -Wall -Wextra -Wall'
+alias ccw='gcc -Wall -Wextra -Wall'
+alias makej='make -j$(nproc)'
 
 # git
 alias gs='git status'
