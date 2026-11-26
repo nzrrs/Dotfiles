@@ -8,7 +8,7 @@ nvm() {
 # git lazy function 
 gfast() {
     git add . &&
-    git commit -m "Lazy to type an commit msg" &&
+    git commit -m "${1:-Lazy to type a commit msg}" &&
     git push
 }
 
