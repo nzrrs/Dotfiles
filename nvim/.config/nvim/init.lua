@@ -37,4 +37,5 @@ require('lazy').setup {
   require 'plugins.terminal',
   require 'plugins.42lines',
   require 'plugins.Markdown',
+  require 'plugins.discord',
 }
