@@ -105,6 +105,14 @@ vim.keymap.set('n', '<leader>j', '*``cgn', opts)
 vim.keymap.set({ 'n', 'v' }, '<leader>y', [["+y]])
 vim.keymap.set('n', '<leader>Y', [["+Y]])
 
+-- Move current line down/up and auto-indent (Normal mode)
+vim.keymap.set("n", "<C-A-j>", ":m .+1<CR>==", { silent = true, desc = "Move line down" })
+vim.keymap.set("n", "<C-A-k>", ":m .-2<CR>==", { silent = true, desc = "Move line up" })
+
+-- Move selected lines down/up, re-select block, and auto-indent (Visual mode)
+vim.keymap.set("v", "<C-A-j>", ":m '>+1<CR>gv=gv", { silent = true, desc = "Move selection down" })
+vim.keymap.set("v", "<C-A-k>", ":m '<-2<CR>gv=gv", { silent = true, desc = "Move selection up" })
+
 -- Toggle diagnostics
 local diagnostics_active = true
 
