@@ -7,7 +7,7 @@ My config files for maintaining a consistent dev environment across machines.
 ## Essential Tools
 - **Editor**: [NeoVim](https://neovim.io/)
 - **Multiplexer**: [Tmux](https://github.com/tmux/tmux/wiki)
-- **Main Terminal**: [Ghostty](https://ghostty.org/)
+- **Main Terminal**: [Kitty](https://github.com/kovidgoyal/kitty)
 - **Shell**: [Zsh](https://www.zsh.org/) + [Oh My Zsh](https://ohmyz.sh/)
 - **Shell Prompt**: [Starship](https://starship.rs/)
 - **File Manager**: [Yazi](https://yazi-rs.github.io/)
