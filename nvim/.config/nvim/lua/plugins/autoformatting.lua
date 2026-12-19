@@ -24,6 +24,9 @@ return {
         end
       end,
       formatters = {
+        ruff_format = {
+          args = { 'format', '--line-length', '79', '--stdin-filename', '$FILENAME', '-' },
+        },
         c_formatter_42 = {
           command = 'c_formatter_42',
           args = { '$FILENAME' },
