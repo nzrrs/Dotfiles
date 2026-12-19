@@ -33,7 +33,6 @@ return {
       severity_sort = true,
     }
 
-
     vim.api.nvim_create_autocmd('LspAttach', {
       group = vim.api.nvim_create_augroup('lsp-attach', { clear = true }),
       callback = function(event)
@@ -61,10 +60,6 @@ return {
         end, 'Hover Documentation')
         map('<C-k>', vim.lsp.buf.signature_help, 'Signature Help')
         map('gD', vim.lsp.buf.declaration, '[G]oto [D]eclaration')
-        map('<leader>e', vim.diagnostic.open_float, 'Show Diagnostics')
-        map('[d', vim.diagnostic.goto_prev, 'Previous Diagnostic')
-        map(']d', vim.diagnostic.goto_next, 'Next Diagnostic')
-
         map('<leader>wa', vim.lsp.buf.add_workspace_folder, '[W]orkspace [A]dd Folder')
         map('<leader>wr', vim.lsp.buf.remove_workspace_folder, '[W]orkspace [R]emove Folder')
 
