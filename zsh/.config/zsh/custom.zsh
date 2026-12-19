@@ -42,6 +42,11 @@ source <(fzf --zsh)
 # zoxide
 eval "$(zoxide init zsh)"
 
+# Functions for commands requiring a VM name
+vbstart() { VBoxManage startvm "$1" --type headless; }
+vbstop() { VBoxManage controlvm "$1" poweroff; }
+vbsave() { VBoxManage controlvm "$1" savestate; }
+
 # startup banner
 # fetch -l nixos --shading-chars sextans --infinite
 fastfetch

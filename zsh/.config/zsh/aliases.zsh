@@ -39,6 +39,11 @@ alias gl='git log --oneline --graph --decorate -n 20'
 alias gd='git diff'
 alias gds='git diff --staged'
 
+# VBoxManage
+alias vbm='VBoxManage'
+
+alias vblist='VBoxManage list vms'
+alias vbrun='VBoxManage list runningvms'
 
 # eza
 alias ls="eza --all --icons=always"
