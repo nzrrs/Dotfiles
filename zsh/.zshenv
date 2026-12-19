@@ -5,3 +5,9 @@ export PATH=$HOME/.npm-global/bin:$PATH
 export NVM_DIR="$HOME/.nvm"
 export EDITOR="nvim"
 export VISUAL="nvim"
+
+# spicetify
+export PATH=$PATH:/home/nzr/.spicetify
+
+# Germinette PATH (1337)
+export PATH="$HOME/.local/bin:$PATH"

@@ -16,4 +16,3 @@ source ~/.config/zsh/custom.zsh
 eval "$(starship init zsh)"
 eval $(thefuck --alias)
 
-export PATH=$PATH:/home/nzr/.spicetify
