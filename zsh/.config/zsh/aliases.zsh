@@ -14,7 +14,8 @@ alias sleep='systemctl suspend'
 alias logout='gnome-session-quit --logout'
 alias cls='clear'
 alias reload='source ~/.zshrc'
-alias clean='cleanmate'
+alias clean='cleanmate --clean --yes; cclean'
+alias update="sudo apt update -y; sudo apt upgrade -y;"
 
 
 #Compiler 
